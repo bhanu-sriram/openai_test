@@ -41,23 +41,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Python.ConnectionTest.executor": "Run",
-    "Python.DNSResolution.executor": "Run",
-    "Python.DeepSeek.executor": "Run",
-    "Python.connectiontest1.executor": "Run",
-    "Python.firecrawl_test.executor": "Run",
-    "Python.initial.executor": "Run",
-    "Python.test_gemini.executor": "Run",
-    "Python.test_gemini_noinference.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/BhanuPrakash_Sriram/PycharmProjects/SampleCode"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Python.ConnectionTest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.DNSResolution.executor&quot;: &quot;Run&quot;,
+    &quot;Python.DeepSeek.executor&quot;: &quot;Run&quot;,
+    &quot;Python.connectiontest1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.firecrawl_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.initial.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_gemini.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_gemini_noinference.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/BhanuPrakash_Sriram/PycharmProjects/SampleCode&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\BhanuPrakash_Sriram\PycharmProjects\SampleCode" />
