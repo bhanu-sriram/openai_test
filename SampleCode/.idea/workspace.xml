@@ -5,27 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8b42b6f7-8ae1-4952-97fe-269cbd9a3927" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/BR_Displays_OCs_1m24s_gemini-2.5-flash.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BR_Displays_OCs_DeepSeek_ModelOutput.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BR_Displays_OCs_Gemini-2.5-Flash_Model_19min_11.4sec.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BR_Displays_OCs_Gemini-2.5-Flash_Model_NoInference.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BR_Displays_OCs_Gemini-2.5-Flash_Model_NoInference_26min_16sec.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BR_Displays_OCs_JUl03Refresh.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BR_OCs_to_add_Jul03Refresh.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ConnectionTest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DNSResolution.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DeepSeek.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FireCrawl.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FireCrawl_Gemini.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/connectiontest1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/firecrawl_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gemini_output.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gemini_output1.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gemini_output_wotext.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/initial.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sampleOutput.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_gemini.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_gemini_noinference.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
